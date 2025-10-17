@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do IT — Iklima</title>
+
+  <!-- Google Font (opsional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS (harus berada di folder css/) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>To-Do IT</h1>
+      <div class="header-right">
+        <button id="themeToggle" class="icon-btn" title="Toggle theme">🌗</button>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="stats">
+        <div class="stat">
+          <small>TOTAL</small>
+          <div id="totalCount" class="big">0</div>
+        </div>
+        <div class="stat">
+          <small>COMPLETED</small>
+          <div id="doneCount" class="big">0</div>
+        </div>
+        <div class="stat">
+          <small>PENDING</small>
+          <div id="pendingCount" class="big">0</div>
+        </div>
+        <div class="stat progress-stat">
+          <small>PROGRESS</small>
+          <div id="progressPercent" class="big">0%</div>
+          <div class="progress-bar">
+            <div id="progressBarFill" class="progress-fill" style="width:0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <form id="taskForm" class="task-form" autocomplete="off">
+        <div class="form-row">
+          <input id="taskInput" type="text" placeholder="Add a todo..." aria-label="Add task" />
+          <input id="dateInput" type="date" aria-label="Due date" />
+          <button id="addBtn" type="submit" class="btn add">＋</button>
+        </div>
+        <div class="form-row second-row">
+          <input id="searchInput" type="search" placeholder="Search tasks... (Ctrl+F)" />
+          <select id="filterSelect" aria-label="Filter tasks">
+            <option value="all">All</option>
+            <option value="pending">Pending</option>
+            <option value="done">Done</option>
+          </select>
+          <button id="deleteAllBtn" type="button" class="btn danger">Delete All</button>
+        </div>
+      </form>
+
+      <div id="msg" class="msg" aria-live="polite"></div>
+
+      <ul id="taskList" class="task-list" aria-label="List of tasks">
+        <!-- items rendered here -->
+      </ul>
+
+      <footer class="footer">
+        <small>Made by <strong>Iklima Fatma Aliena</strong> — CodingCamp 13Oct2025</small>
+      </footer>
+    </section>
+  </main>
+
+  <!-- JS (harus berada di folder js/) -->
+  <script src="js/script.js"></script>
+</body>
+</html>
